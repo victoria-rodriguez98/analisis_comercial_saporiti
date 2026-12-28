@@ -70,7 +70,8 @@ Si bien los principales clientes son los clasificados como A, no debemos subesti
 
 El análisis comercial de 2026 evidencia un crecimiento del volumen vendido, pero una disminución de la facturación respecto de 2025, lo que plantea la necesidad de revisar precios y mix de productos. Asimismo, se identifican patrones de estacionalidad que permiten mejorar la planificación productiva y la gestión de stocks. Por otro lado, la facturación presenta una concentración importante en determinados segmentos y diferencias de participación entre vendedores y zonas, lo que permite reconocer cuentas estratégicas y detectar oportunidades de desarrollo comercial.
 
-Licencia y autoría
+## Licencia y autoría
 © 2025 - Proyecto académico realizado por Victoria Rodriguez
+
 Licencia: Creative Commons Attribution 4.0  
 
