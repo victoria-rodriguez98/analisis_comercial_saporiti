@@ -6,9 +6,13 @@ A partir de este análisis, se busca identificar tendencias, posibles patrones d
 
 ## Preguntas de análisis
 •	¿Cómo evolucionaron las ventas a lo largo del período?
+
 •	¿Qué productos y segmentos concentran la mayor parte de las ventas?
+
 •	¿Existen meses en los que las ventas aumentan o disminuyen de manera recurrente?
+
 •	¿Cómo varían las ventas según el vendedor y el tipo de producto?
+
 •	¿La evolución de la facturación en dólares coincide con la evolución del volumen vendido?
 
 ## Fuente de datos
