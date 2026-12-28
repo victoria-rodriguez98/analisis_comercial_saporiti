@@ -42,7 +42,8 @@ La base fue seleccionada por su relevancia para el análisis comercial, su cober
 
 ## Resultados obtenidos
 
-![Estacionalidad de volumen](análisis_comercial_saporiti/Visualizaciones/estacionalidad_volumen.png)
+![Estacionalidad de volumen](Visualizaciones/estacionalidad_volumen.png)
+
 
 Se observa que las ventas siguen una estacionalidad: en junio/julio es donde tenemos la temporada baja mientras que en octubre y noviembre tenemos las ventas más altas. Lo cual es correcto ya que es una empresa B2B (business to business) donde el pico de ventas de nuestros clientes es en diciembre (helados y gaseosas).
  
