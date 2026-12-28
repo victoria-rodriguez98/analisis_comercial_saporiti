@@ -22,19 +22,27 @@ La base fue seleccionada por su relevancia para el análisis comercial, su cober
 
 ## Herramientas utilizadas
 •	Google Colab: entorno de desarrollo y ejecución del notebook.
+
 •	Python: lenguaje de programación para el procesamiento y análisis de datos.
+
 •	pandas: limpieza, transformación, agrupación y análisis de la base de ventas.
+
 •	Matplotlib y Seaborn: visualización de tendencias, comparaciones y distribuciones.
+
 •	GitHub: documentación y organización del proyecto.
 
 ## Estructura del proyecto
 •	datos/ → datasets limpios y dataset final
+
 •	notebooks/ → análisis en Python  
+
 •	visualizaciones/ → gráficos exportados  
+
 •	panel de control/ → tablero Power BI  
 
 ## Resultados obtenidos
- 
+
+![Estacionalidad de volumen](análisis_comercial_saporiti/Visualizaciones/estacionalidad_volumen.png)
 
 Se observa que las ventas siguen una estacionalidad: en junio/julio es donde tenemos la temporada baja mientras que en octubre y noviembre tenemos las ventas más altas. Lo cual es correcto ya que es una empresa B2B (business to business) donde el pico de ventas de nuestros clientes es en diciembre (helados y gaseosas).
  
