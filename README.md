@@ -54,8 +54,12 @@ El segmento de mayor facturación son las bebidas sin alcohol, siguiéndolo los 
 ![TOP3_Volumen](Visualizaciones/top3_volumen.png)
   
 Bebidas sin alcohol y Farináceos lideran tanto en facturación como en volumen de ventas. El tercer puesto varía según el indicador: Filial Saporiti (exportaciones) en facturación y Lácteos en volumen.
+
+![Clientes_Clasificacion](Visualizaciones/clasificacion_volumen.png)
  
 Lo mismo podemos observar con los clientes, difiere la participación dependiendo si miramos su facturación o volumen.
+
+![Clientes_Facturación](Visualizaciones/clientes_facturacion.png)
 La participación de cada cliente también varía según si se mide por facturación o por volumen de ventas. Esto puede ser por descuentos comerciales, mix de productos con mayor valor agregado, otros. 
 
  
