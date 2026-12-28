@@ -55,18 +55,19 @@ El segmento de mayor facturación son las bebidas sin alcohol, siguiéndolo los 
   
 Bebidas sin alcohol y Farináceos lideran tanto en facturación como en volumen de ventas. El tercer puesto varía según el indicador: Filial Saporiti (exportaciones) en facturación y Lácteos en volumen.
 
-![Clientes_Clasificacion](Visualizaciones/clasificacion_volumen.png)
- 
+![Clientes_Facturación](Visualizaciones/clientes_facturacion.png)
+
 Lo mismo podemos observar con los clientes, difiere la participación dependiendo si miramos su facturación o volumen.
 
-![Clientes_Facturación](Visualizaciones/clientes_facturacion.png)
-La participación de cada cliente también varía según si se mide por facturación o por volumen de ventas. Esto puede ser por descuentos comerciales, mix de productos con mayor valor agregado, otros. 
+![Clientes_Clasificacion](Visualizaciones/clasificacion_volumen.png)
 
- 
 Si bien los principales clientes son los clasificados como A, no debemos subestimar la importancia de los clientes B, que concentran más del 50% de nuestra facturación.
 
+## Dashboard
 
-Dashboard
+*   **Vista previa con imagen enlazada (el truco más visual):** Exportá la primera página (o una captura) del PDF como `.png` y usala como botón que dirige al archivo PDF:```markdown
+[![Vista previa del informe](Panel_de_control/portada_pdf.png)](Panel_de_control/Análisis_de_ventas.pdf)
+
  
 El análisis comercial de 2026 evidencia un crecimiento del volumen vendido, pero una disminución de la facturación respecto de 2025, lo que plantea la necesidad de revisar precios y mix de productos. Asimismo, se identifican patrones de estacionalidad que permiten mejorar la planificación productiva y la gestión de stocks. Por otro lado, la facturación presenta una concentración importante en determinados segmentos y diferencias de participación entre vendedores y zonas, lo que permite reconocer cuentas estratégicas y detectar oportunidades de desarrollo comercial.
 
