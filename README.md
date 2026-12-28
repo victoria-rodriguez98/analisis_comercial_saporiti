@@ -44,10 +44,14 @@ La base fue seleccionada por su relevancia para el análisis comercial, su cober
 
 ![Estacionalidad de volumen](Visualizaciones/estacionalidad_volumen.png)
 
-
 Se observa que las ventas siguen una estacionalidad: en junio/julio es donde tenemos la temporada baja mientras que en octubre y noviembre tenemos las ventas más altas. Lo cual es correcto ya que es una empresa B2B (business to business) donde el pico de ventas de nuestros clientes es en diciembre (helados y gaseosas).
+
+![segmento_facturación](Visualizaciones/segmento_facturacion.png)
  
 El segmento de mayor facturación son las bebidas sin alcohol, siguiéndolo los farináceos. 
+
+![TOP3_Facturación](Visualizaciones/top3_facturacion.png)
+![TOP3_Volumen](Visualizaciones/top3_volumen.png)
   
 Bebidas sin alcohol y Farináceos lideran tanto en facturación como en volumen de ventas. El tercer puesto varía según el indicador: Filial Saporiti (exportaciones) en facturación y Lácteos en volumen.
  
